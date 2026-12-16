@@ -31,7 +31,7 @@ field_storages:
   - {name: field_price, type: text}
   - {name: field_direction, type: taxonomy, vocabulary: directions}
   - {name: field_client, type: text}
-  - {name: field_year, type: number, config: {number_kind: integer}}
+  - {name: field_year, type: number, config: {number_kind: integer, ungrouped: true}}
   - {name: field_site, type: link}
   - {name: field_services, type: reference, target: [service], multiple: true}
 

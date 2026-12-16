@@ -46,7 +46,7 @@ The theme comes with a demo site in English (`demo/en.yaml`): a studio
 with its services, projects, team, clients' quotes, contacts and a
 request form, the front page built of the theme's bands - as on the
 screenshot. The projects' and the team's pictures come with the theme
-(`demo/images`). On a new site (Kosatka 0.1.6 or newer):
+(`demo/images`). On a new site:
 
 ```bash
 app install -site-name "North Code" -admin-name admin -admin-email admin@example.com \
